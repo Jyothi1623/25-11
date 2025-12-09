@@ -1,0 +1,35 @@
+body {
+    background-color: darkkhaki;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+#taskInput {
+    width: 250px;
+    padding: 8px;
+    margin-right: 10px;
+    color: chocolate;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+    color: blueviolet;
+    background-color: antiquewhite;
+}
+
+li {
+    margin: 10px 0;
+    list-style: none;
+    
+}
+
+.edit-btn, .delete-btn, .save-btn {
+    margin-left: 10px;
+    cursor: pointer;
+    padding: 4px 8px;
+}
+
+#errorMsg {
+    color: red;
+}
